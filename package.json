@@ -9,7 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@emotion/react": "^11.10.6",
+    "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.10.4",
     "@faker-js/faker": "^7.6.0",
     "@mui/icons-material": "^5.10.16",
